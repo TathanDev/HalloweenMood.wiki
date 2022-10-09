@@ -1,3 +1,1 @@
-Download the mod : https://www.curseforge.com/minecraft/mc-mods/halloween-mood
-
-Join the Discord : https://discord.gg/nuDEYcFX4j
+Download the mod : https://www.curseforge.com/minecraft/mc-mods/halloween-mood or/and join the Discord : https://discord.gg/nuDEYcFX4j !
