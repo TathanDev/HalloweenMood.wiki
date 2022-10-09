@@ -1,5 +1,4 @@
-# Welcome to the HalloweenMood wiki!
-
-## How to activate the Halloween Difficullty ?
+![](https://cdn.discordapp.com/attachments/978717923948499055/1028592041841659954/Halloween_Mood_Banner.png)
+# How to activate the Halloween Difficullty ?
 If you want to play with the Halloween Difficulty, you can use the command `/halloween start`.
 If you are to scared, just execute the command `/halloween stop`.
