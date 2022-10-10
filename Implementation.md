@@ -17,9 +17,8 @@ dependencies {
 The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/halloween-mood/files) of the mod.
 
 
-## Exemple
-If you want to do something when the player is in the Halloween Difficulty :
-
+## Exemples
+1) If you want to do something when the player is in the Halloween Difficulty 👍 
 ```java
 @Mod.EventBusSubscriber(modid = "YOURMODID")
 public class Events {
@@ -40,5 +39,16 @@ public class Events {
 
         }
     }
+}
+```
+
+2) Add a candy 
+  ```java
+public class ItemsRegistry {
+
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, YOURMOD.MODID);
+
+    public static final RegistryObject<Item> EXEMPLE_CANDY = ITEMS.register("exemple_candy",
+            () -> new Candy(new Item.Properties().tab(TabsRegistry.HALLOWEEN_TAB).stacksTo(1).food(new FoodProperties.Builder().fast().nutrition(2).saturationMod(0.2F).build()), MobEffects.YOUR_EFFECT, duration, amplifier));
 }
 ```
