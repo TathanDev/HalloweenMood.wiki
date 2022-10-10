@@ -18,7 +18,7 @@ The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/m
 
 
 ## Exemples
-### 1) If you want to do something when the player is in the Halloween Difficulty 👍 
+### Execute something when the player is in the Halloween Difficulty 
 ```java
 @Mod.EventBusSubscriber(modid = "YOURMODID")
 public class Events {
@@ -42,7 +42,7 @@ public class Events {
 }
 ```
 
-### 2) Add a candy 
+### Add a candy 
   ```java
 public class ItemsRegistry {
 
