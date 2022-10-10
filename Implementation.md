@@ -1,4 +1,3 @@
-# Implementation
 Want to implement Halloween Mood in your own mod? You can do it by adding the following to your `build.gradle` :
 
 ```gradle
@@ -18,7 +17,7 @@ The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/m
 
 
 # Exemples
-### Execute something when the player is in the Halloween Difficulty 
+## Execute something when the player is in the Halloween Difficulty 
 ```java
 @Mod.EventBusSubscriber(modid = "YOURMODID")
 public class Events {
@@ -42,7 +41,7 @@ public class Events {
 }
 ```
 
-### Add a candy 
+## Add a candy 
   ```java
 public class ItemsRegistry {
 
