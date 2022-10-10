@@ -1,5 +1,5 @@
-## Implementation
-Want to implement Halloween Mood in your own mod? You can do it by adding the following to your `build.gradle`:
+# Implementation
+Want to implement Halloween Mood in your own mod? You can do it by adding the following to your `build.gradle` :
 
 ```gradle
 repositories {
@@ -17,7 +17,7 @@ dependencies {
 The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/halloween-mood/files) of the mod.
 
 
-## Exemples
+# Exemples
 ### Execute something when the player is in the Halloween Difficulty 
 ```java
 @Mod.EventBusSubscriber(modid = "YOURMODID")
