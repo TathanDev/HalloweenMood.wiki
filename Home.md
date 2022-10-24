@@ -4,4 +4,4 @@ If you want to play with the Halloween Difficulty, you can use the command `/hal
 If you are to scared, just execute the command `/halloween stop`.
 
 # Where i can find some candies ?
-You can trade pumpkins for candy from the villagers.
+You can trade pumpkins for candy from the villagers or find chest with candies inside
