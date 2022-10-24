@@ -10,7 +10,7 @@ repositories {
 
 
 dependencies {
-    implementation fg.deobf("curse.maven:687184:VERSIONID") 
+    implementation fg.deobf("curse.maven:halloween-687184:VERSIONID") 
 }
 ```
 The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/halloween-mood/files) of the mod.
@@ -49,5 +49,15 @@ public class ItemsRegistry {
 
     public static final RegistryObject<Item> EXEMPLE_CANDY = ITEMS.register("exemple_candy",
             () -> new Candy(new Item.Properties().tab(TabsRegistry.HALLOWEEN_TAB).stacksTo(1).food(new FoodProperties.Builder().fast().nutrition(2).saturationMod(0.2F).build()), MobEffects.YOUR_EFFECT, duration, amplifier));
+}
+```
+You can also add the candies tag to your candy :
+in ressources/data/halloween_mood/tags/items/candies.json
+```json
+{
+  "replace": false,
+  "values": [
+    "your_modid:candy_name"
+  ]
 }
 ```
