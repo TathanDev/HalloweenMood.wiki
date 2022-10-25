@@ -1,4 +1,4 @@
-Want to implement Halloween Mood in your own mod? You can do it by adding the following to your `build.gradle` :
+Want to implement Halloween Mood in your own mod? You can do it by adding the following lines to your `build.gradle` :
 
 ```gradle
 repositories {
@@ -17,7 +17,8 @@ The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/m
 
 
 # Exemples
-## Execute something when the player is in the Halloween Difficulty 
+
+## Execute something when a player is in the Halloween Difficulty 
 ```java
 @Mod.EventBusSubscriber(modid = "YOURMODID")
 public class Events {
@@ -42,13 +43,14 @@ public class Events {
 ```
 
 ## Add a candy 
+
   ```java
 public class ItemsRegistry {
 
-    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, YOURMOD.MODID);
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, "YOURMODID");
 
     public static final RegistryObject<Item> EXEMPLE_CANDY = ITEMS.register("exemple_candy",
-            () -> new Candy(new Item.Properties().tab(TabsRegistry.HALLOWEEN_TAB).stacksTo(1).food(new FoodProperties.Builder().fast().nutrition(2).saturationMod(0.2F).build()), MobEffects.YOUR_EFFECT, duration, amplifier));
+            () -> new Candy(new Item.Properties().tab(TabsRegistry.HALLOWEEN_TAB).stacksTo(32).food(new FoodProperties.Builder().fast().nutrition(2).saturationMod(0.2F).build()), MobEffects.YOUR_EFFECT, duration, amplifier));
 }
 ```
 You can also add the candies tag to your candy :
