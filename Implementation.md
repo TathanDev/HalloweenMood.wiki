@@ -2,12 +2,8 @@ Want to implement Halloween Mood in your own mod? You can do it by adding the fo
 
 ```gradle
 repositories {
-
      maven { url "https://cursemaven.com" }
-
-
 }
-
 
 dependencies {
     implementation fg.deobf("curse.maven:halloween-687184:VERSIONID") 
