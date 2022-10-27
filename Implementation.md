@@ -73,3 +73,4 @@ public class Events {
     }   
 }
 ```
+Note : this event will be executed twice because it is call when the player is eating the candy
