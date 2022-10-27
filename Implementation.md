@@ -59,3 +59,17 @@ in ressources/data/halloween_mood/tags/items/candies.json
   ]
 }
 ```
+
+## Execute something when the player eat a candy
+```java
+@Mod.EventBusSubscriber(modid = "YOURMODID")
+public class Events {
+
+    @SubscribeEvent
+    public static void onCandyIsEat(OnPlayerEatCandy event) {
+
+          //Your Stuff
+
+    }   
+}
+```
