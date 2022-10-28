@@ -6,10 +6,10 @@ repositories {
 }
 
 dependencies {
-    implementation fg.deobf("curse.maven:halloween-687184:VERSIONID") 
+    implementation fg.deobf("curse.maven:halloween-687184:FILEID") 
 }
 ```
-The VERSIONID can be found in the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/halloween-mood/files) of the mod.
+The FILEID can be found in the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/halloween-mood/files) of the mod.
 
 
 # Exemples
