@@ -83,6 +83,7 @@ Put this file in `data/halloween_mood/tags/items/against_fear.json` :
   "replace": false,
   "values": [
     "minecraft:the_item_you_want",
-    "modid:item"  ]
+    "modid:item"  
+   ]
 }
 ```
