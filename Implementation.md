@@ -74,3 +74,15 @@ public class Events {
 }
 ```
 Note : this event will be executed twice because it is call when the player is eating the candy
+
+## Add an item to the against_fear tag
+You have an item for your mod or you making a modpack and you want that if we have this item in our hand, we don"t be afraid at night ?
+Put this file in `data/halloween_mood/tags/items/against_fear.json` :
+```json
+{
+  "replace": false,
+  "values": [
+    "minecraft:the_item_you_want",
+    "modid:item"  ]
+}
+```
